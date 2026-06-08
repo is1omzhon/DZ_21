@@ -34,7 +34,7 @@ do
             {
                 Console.WriteLine("================");
                 string text3 = "C# is awesome";
-                var stringCount = StringHelper.Reverse(text3);
+                var stringCount = StringHelper.CountWords(text3);
                 Console.WriteLine($"{text3} => {stringCount}");
                 break;
             }
@@ -66,8 +66,6 @@ do
     strUserChoice = Console.ReadLine();
 
 } while (strUserChoice.ToLower() == "ha");
-
-
 
 
 
