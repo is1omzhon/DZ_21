@@ -1,0 +1,14 @@
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\bin\Debug\net10.0\DZ_21.exe
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\bin\Debug\net10.0\DZ_21.deps.json
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\bin\Debug\net10.0\DZ_21.runtimeconfig.json
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\bin\Debug\net10.0\DZ_21.dll
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\bin\Debug\net10.0\DZ_21.pdb
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\DZ_21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\DZ_21.AssemblyInfoInputs.cache
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\DZ_21.AssemblyInfo.cs
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\DZ_21.csproj.CoreCompileInputs.cache
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\DZ_21.dll
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\refint\DZ_21.dll
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\DZ_21.pdb
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\DZ_21.genruntimeconfig.cache
+C:\Users\islom_obbpec\OneDrive\Рабочий стол\Проекты С#\_DZ\DZ_21\obj\Debug\net10.0\ref\DZ_21.dll
