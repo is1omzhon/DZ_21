@@ -17,7 +17,8 @@ Loyiha quyidagi 4 ta asosiy amalni bajaradi:
 - .NET SDK (6.0 yoki undan yuqori)
 - C# compiler
 
-### Ishga tushirish bosqichlari
+# Dasturni ishga tushirish
+dotnet run
 
 ## IsPolidrome
 ![1 Programma ishlashi](/assets/1polidrom.gif)
@@ -32,6 +33,3 @@ Loyiha quyidagi 4 ta asosiy amalni bajaradi:
 ![4  Programma ishlashi](/assets/4Factorial,%20Odd.gif)
 
 
-
-# Dasturni ishga tushirish
-dotnet run
